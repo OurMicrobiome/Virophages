@@ -1,0 +1,160 @@
+---
+title: "Comparative Linear Gene Map (Imagivirus, High Quality, and Reference Virophages)"
+author: "Nish"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+# Import libraries
+library(tidyverse)
+library(gggenomes)
+```
+
+## Reading GFF Files
+
+```{r}
+gff_path <- "/work/pi_jlb_umass_edu/blanchardlab/virophages/Github_repo/Linear_GeneMap/LinearMap_GFF_Files/"
+
+full_path <- list.files(gff_path, full.names = T)
+full_path
+```
+
+```{r}
+# Reorder files to include reference sequences first then Harvard Forest Viruses
+rank_files <- function(file){
+  if (grepl("Sputnik", file)){
+    return(1)
+  } else if (grepl("Zamilon", file)){
+    return(2)
+  } else if (grepl("Mavirus", file)){
+    return(3)
+  } else if (grepl("Imagi", file)){
+    return(4)
+  } else if (grepl("HQual1", file)){
+    return(5)
+  } else if (grepl("HQual2", file)){
+    return(6)
+  } else {return(7)}
+}
+
+## Apply the function
+new_rank <- sapply(full_path, rank_files)
+
+# Convert back array back into list
+full_path <- full_path[order(new_rank)]
+```
+
+### Reading Sequence and Genomic Features
+
+```{r}
+# Read the genomic features of the gff files
+seqs <- read_seqs(full_path)
+genes <- read_feats(full_path)
+```
+
+
+## Specify Conserved Genes and Label Genomes
+```{r}
+## Filter for sequences containing consistent gene naming
+genes %>% 
+  filter(product %in% c("MCP", "Penton", "PRO", "ATPase")) %>% 
+  select(file_id, product) %>% 
+  {print(paste("Files:", paste(unique(.$file_id), collapse = ","), "contain consistent conserved gene names"))}
+```
+
+```{r}
+## Set consistent naming for conserved genes and integrase for the reference sequences
+
+# Assign vector based on locus_tag for each conserved gene 
+MCP_locus_id <- c("Mvrk_gpp18", "Sputnik_gp20", "X812_gp06")
+Penton_locus_id <- c("Mvrk_gpp17", "Sputnik_gp19", "Sputnik_gp18", "Sputnik_gp08", "X812_gp05")
+PRO_locus_id <- c("Mvrk_gpp16", "Sputnik_gp09", "X812_gp12")
+ATPase_locus_id <- c("Mvrk_gpp15", "Sputnik_gp03", "X812_gp18")
+Integrase_locus_id <- c("Sputnik_gp10", "X812_gp11")
+rve_int_locus_id <- c("Mvrk_gpp02")
+
+# Assign vector for common conserved protein names
+protein_names <- c("MCP", "Penton", "PRO", "ATPase", "Integrase", "rve integrase")
+
+
+# Match locus_tag names to conserved gene vectors and replace product with common protein name
+genes <- genes %>%
+  mutate(product = case_when(
+    locus_tag %in% MCP_locus_id ~ protein_names[1],
+    locus_tag %in% Penton_locus_id ~ protein_names[2],
+    locus_tag %in% PRO_locus_id ~ protein_names[3],
+    locus_tag %in% ATPase_locus_id ~ protein_names[4],
+    locus_tag %in% Integrase_locus_id ~ protein_names[5],
+    locus_tag %in% rve_int_locus_id ~ protein_names[6],
+    TRUE ~ product
+  ))
+
+# Check if names were accurately replaced
+genes %>%
+  filter(product %in% protein_names) %>%
+  select(file_id, product)
+```
+
+```{r}
+# Create a column for the sequence labels based on the file name
+genes <- genes %>% 
+  mutate(virus_name = sapply(strsplit(as.character(file_id), "_"), `[`, 1))
+```
+
+## Set Color Values for Conserved Genes
+```{r}
+  # Column for Colored Key
+genes <- genes %>% 
+  mutate(color_key = ifelse(product %in% c("MCP","Penton", "PRO","ATPase","Integrase","rve integrase"), product, "Hypothetical Protein"))
+```
+
+```{r}
+# Set color Parameters
+library(RColorBrewer)
+color_palette <- brewer.pal(n=9, name = "BrBG")
+
+## Create function for colors assigned to conserved and non conserved genes
+display_color <- function(label_group){
+  if (label_group %in% "MCP"){
+    return(color_palette[3])
+  } else if(label_group %in% "Penton"){
+    return(color_palette[7])
+  } else if(label_group %in% "PRO"){
+    return(color_palette[8])
+  } else if(label_group %in% "ATPase"){
+    return(color_palette[1])
+  } else if(label_group %in% "Integrase"){
+    return(color_palette[9])
+  } else if(label_group %in% "rve integrase"){
+    return("darkred")
+  } else{return("white")}
+}
+
+## Call and apply function
+colors <- sapply(genes$color_key, display_color)
+```
+
+## Plot Gene Map
+
+```{r}
+png(filename = "Linear_Gene_Map.tiff", width = 11, height=5, units = "in", res = 300)
+
+gggenomes(genes, seqs) +
+  geom_seq()+
+  geom_gene(aes(fill=color_key)) +
+  geom_seq_label(aes(label = unique(genes$virus_name))) +
+  theme(legend.position = "right", legend.key.size =unit(5, "mm"),
+        panel.background = element_rect(fill = "white")) +
+  scale_fill_manual("Genes", values = colors)
+
+dev.off()
+```
+
+```{r}
+ggsave(filename = "Linear_Gene_Map.tiff", plot = my_plot, width = 11, height = 5)
+```

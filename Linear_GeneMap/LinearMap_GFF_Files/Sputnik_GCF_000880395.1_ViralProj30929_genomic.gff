@@ -1,0 +1,51 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+#!genome-build ViralProj30929
+#!genome-build-accession NCBI_Assembly:GCF_000880395.1
+##sequence-region NC_011132.1 1 18343
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=543939
+NC_011132.1	RefSeq	region	1	18343	.	+	.	ID=NC_011132.1:1..18343;Dbxref=taxon:543939;Is_circular=true;country=France;gbkey=Src;mol_type=genomic DNA;nat-host=Acanthamoeba polyphaga mimivirus;note=parasite of Acanthamoeba polyphaga mimivirus
+NC_011132.1	RefSeq	gene	1	435	.	+	.	ID=gene-Sputnik_gp01;Dbxref=GeneID:6760351;Name=Sputnik_gp01;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp01
+NC_011132.1	RefSeq	CDS	1	435	.	+	0	ID=cds-YP_002122362.1;Parent=gene-Sputnik_gp01;Dbxref=GenBank:YP_002122362.1,GeneID:6760351;Name=YP_002122362.1;gbkey=CDS;locus_tag=Sputnik_gp01;product=V1;protein_id=YP_002122362.1
+NC_011132.1	RefSeq	gene	491	835	.	+	.	ID=gene-Sputnik_gp02;Dbxref=GeneID:6760350;Name=Sputnik_gp02;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp02
+NC_011132.1	RefSeq	CDS	491	835	.	+	0	ID=cds-YP_002122363.1;Parent=gene-Sputnik_gp02;Dbxref=GenBank:YP_002122363.1,GeneID:6760350;Name=YP_002122363.1;gbkey=CDS;locus_tag=Sputnik_gp02;product=V2;protein_id=YP_002122363.1
+NC_011132.1	RefSeq	gene	1090	1827	.	-	.	ID=gene-Sputnik_gp03;Dbxref=GeneID:6760349;Name=Sputnik_gp03;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp03
+NC_011132.1	RefSeq	CDS	1090	1827	.	-	0	ID=cds-YP_002122364.1;Parent=gene-Sputnik_gp03;Dbxref=GenBank:YP_002122364.1,GeneID:6760349;Name=YP_002122364.1;Note=DNA packaging%3B similar to Acanthamoeba polyphaga mimivirus MIMI_L712;gbkey=CDS;locus_tag=Sputnik_gp03;product=V3;protein_id=YP_002122364.1
+NC_011132.1	RefSeq	gene	1918	2337	.	+	.	ID=gene-Sputnik_gp04;Dbxref=GeneID:6760331;Name=Sputnik_gp04;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp04
+NC_011132.1	RefSeq	CDS	1918	2337	.	+	0	ID=cds-YP_002122365.1;Parent=gene-Sputnik_gp04;Dbxref=GenBank:YP_002122365.1,GeneID:6760331;Name=YP_002122365.1;gbkey=CDS;locus_tag=Sputnik_gp04;product=V4;protein_id=YP_002122365.1
+NC_011132.1	RefSeq	gene	2746	3105	.	+	.	ID=gene-Sputnik_gp05;Dbxref=GeneID:6760346;Name=Sputnik_gp05;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp05
+NC_011132.1	RefSeq	CDS	2746	3105	.	+	0	ID=cds-YP_002122366.1;Parent=gene-Sputnik_gp05;Dbxref=GenBank:YP_002122366.1,GeneID:6760346;Name=YP_002122366.1;gbkey=CDS;locus_tag=Sputnik_gp05;product=V5;protein_id=YP_002122366.1
+NC_011132.1	RefSeq	gene	3156	4088	.	+	.	ID=gene-Sputnik_gp06;Dbxref=GeneID:6760339;Name=Sputnik_gp06;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp06
+NC_011132.1	RefSeq	CDS	3156	4088	.	+	0	ID=cds-YP_002122367.1;Parent=gene-Sputnik_gp06;Dbxref=GenBank:YP_002122367.1,GeneID:6760339;Name=YP_002122367.1;Note=putative protein-protein interactions in factories%3B similar to Acanthamoeba polyphaga mimivirus MIMI_R196;gbkey=CDS;locus_tag=Sputnik_gp06;product=V6;protein_id=YP_002122367.1
+NC_011132.1	RefSeq	gene	4126	4836	.	+	.	ID=gene-Sputnik_gp07;Dbxref=GeneID:6760347;Name=Sputnik_gp07;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp07
+NC_011132.1	RefSeq	CDS	4126	4836	.	+	0	ID=cds-YP_002122368.1;Parent=gene-Sputnik_gp07;Dbxref=GenBank:YP_002122368.1,GeneID:6760347;Name=YP_002122368.1;Note=putative protein-protein interactions in factories%3B similar to Acanthamoeba polyphaga mimivirus MIMI_R239;gbkey=CDS;locus_tag=Sputnik_gp07;product=V7;protein_id=YP_002122368.1
+NC_011132.1	RefSeq	gene	4858	5412	.	+	.	ID=gene-Sputnik_gp08;Dbxref=GeneID:6760348;Name=Sputnik_gp08;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp08
+NC_011132.1	RefSeq	CDS	4858	5412	.	+	0	ID=cds-YP_002122369.1;Parent=gene-Sputnik_gp08;Dbxref=GenBank:YP_002122369.1,GeneID:6760348;Name=YP_002122369.1;Note=minor virion protein;gbkey=CDS;locus_tag=Sputnik_gp08;product=V8;protein_id=YP_002122369.1
+NC_011132.1	RefSeq	gene	5448	5975	.	+	.	ID=gene-Sputnik_gp09;Dbxref=GeneID:6760344;Name=Sputnik_gp09;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp09
+NC_011132.1	RefSeq	CDS	5448	5975	.	+	0	ID=cds-YP_002122370.1;Parent=gene-Sputnik_gp09;Dbxref=GenBank:YP_002122370.1,GeneID:6760344;Name=YP_002122370.1;gbkey=CDS;locus_tag=Sputnik_gp09;product=V9;protein_id=YP_002122370.1
+NC_011132.1	RefSeq	gene	6183	6863	.	-	.	ID=gene-Sputnik_gp10;Dbxref=GeneID:6760345;Name=Sputnik_gp10;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp10
+NC_011132.1	RefSeq	CDS	6183	6863	.	-	0	ID=cds-YP_002122371.1;Parent=gene-Sputnik_gp10;Dbxref=GenBank:YP_002122371.1,GeneID:6760345;Name=YP_002122371.1;gbkey=CDS;locus_tag=Sputnik_gp10;product=integrase;protein_id=YP_002122371.1
+NC_011132.1	RefSeq	gene	6950	7438	.	+	.	ID=gene-Sputnik_gp11;Dbxref=GeneID:6760337;Name=Sputnik_gp11;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp11
+NC_011132.1	RefSeq	CDS	6950	7438	.	+	0	ID=cds-YP_002122372.1;Parent=gene-Sputnik_gp11;Dbxref=GenBank:YP_002122372.1,GeneID:6760337;Name=YP_002122372.1;gbkey=CDS;locus_tag=Sputnik_gp11;product=V11;protein_id=YP_002122372.1
+NC_011132.1	RefSeq	gene	8144	8602	.	+	.	ID=gene-Sputnik_gp12;Dbxref=GeneID:6760343;Name=Sputnik_gp12;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp12
+NC_011132.1	RefSeq	CDS	8144	8602	.	+	0	ID=cds-YP_002122373.1;Parent=gene-Sputnik_gp12;Dbxref=GenBank:YP_002122373.1,GeneID:6760343;Name=YP_002122373.1;Note=similar to Acanthamoeba polyphaga mimivirus MIMI_R546;gbkey=CDS;locus_tag=Sputnik_gp12;product=V12;protein_id=YP_002122373.1
+NC_011132.1	RefSeq	gene	9044	11383	.	+	.	ID=gene-Sputnik_gp13;Dbxref=GeneID:6760342;Name=Sputnik_gp13;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp13
+NC_011132.1	RefSeq	CDS	9044	11383	.	+	0	ID=cds-YP_002122374.1;Parent=gene-Sputnik_gp13;Dbxref=GenBank:YP_002122374.1,GeneID:6760342;Name=YP_002122374.1;Note=DNA replication%3B C-terminal SF3 helicase domain%3B similar to Acanthamoeba polyphaga Mimivirus MIMI_L206%3B diverged N-terminal primase domain;gbkey=CDS;locus_tag=Sputnik_gp13;product=V13;protein_id=YP_002122374.1
+NC_011132.1	RefSeq	gene	11444	11788	.	+	.	ID=gene-Sputnik_gp14;Dbxref=GeneID:6760341;Name=Sputnik_gp14;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp14
+NC_011132.1	RefSeq	CDS	11444	11788	.	+	0	ID=cds-YP_002122375.1;Parent=gene-Sputnik_gp14;Dbxref=GenBank:YP_002122375.1,GeneID:6760341;Name=YP_002122375.1;gbkey=CDS;locus_tag=Sputnik_gp14;product=V14;protein_id=YP_002122375.1
+NC_011132.1	RefSeq	gene	11838	12167	.	-	.	ID=gene-Sputnik_gp15;Dbxref=GeneID:6760335;Name=Sputnik_gp15;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp15
+NC_011132.1	RefSeq	CDS	11838	12167	.	-	0	ID=cds-YP_002122376.1;Parent=gene-Sputnik_gp15;Dbxref=GenBank:YP_002122376.1,GeneID:6760335;Name=YP_002122376.1;Note=membrane protein;gbkey=CDS;locus_tag=Sputnik_gp15;product=V15;protein_id=YP_002122376.1
+NC_011132.1	RefSeq	gene	12205	12597	.	-	.	ID=gene-Sputnik_gp16;Dbxref=GeneID:6760340;Name=Sputnik_gp16;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp16
+NC_011132.1	RefSeq	CDS	12205	12597	.	-	0	ID=cds-YP_002122377.1;Parent=gene-Sputnik_gp16;Dbxref=GenBank:YP_002122377.1,GeneID:6760340;Name=YP_002122377.1;gbkey=CDS;locus_tag=Sputnik_gp16;product=V16;protein_id=YP_002122377.1
+NC_011132.1	RefSeq	gene	12929	13195	.	-	.	ID=gene-Sputnik_gp17;Dbxref=GeneID:6760333;Name=Sputnik_gp17;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp17
+NC_011132.1	RefSeq	CDS	12929	13195	.	-	0	ID=cds-YP_002122378.1;Parent=gene-Sputnik_gp17;Dbxref=GenBank:YP_002122378.1,GeneID:6760333;Name=YP_002122378.1;Note=putative IS3 family transposase A protein;gbkey=CDS;locus_tag=Sputnik_gp17;product=V17;protein_id=YP_002122378.1
+NC_011132.1	RefSeq	gene	13548	14051	.	+	.	ID=gene-Sputnik_gp18;Dbxref=GeneID:6760334;Name=Sputnik_gp18;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp18
+NC_011132.1	RefSeq	CDS	13548	14051	.	+	0	ID=cds-YP_002122379.1;Parent=gene-Sputnik_gp18;Dbxref=GenBank:YP_002122379.1,GeneID:6760334;Name=YP_002122379.1;gbkey=CDS;locus_tag=Sputnik_gp18;product=V18;protein_id=YP_002122379.1
+NC_011132.1	RefSeq	gene	14029	14685	.	+	.	ID=gene-Sputnik_gp19;Dbxref=GeneID:6760336;Name=Sputnik_gp19;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp19
+NC_011132.1	RefSeq	CDS	14029	14685	.	+	0	ID=cds-YP_002122380.1;Parent=gene-Sputnik_gp19;Dbxref=GenBank:YP_002122380.1,GeneID:6760336;Name=YP_002122380.1;Note=minor virion protein;gbkey=CDS;locus_tag=Sputnik_gp19;product=V19;protein_id=YP_002122380.1
+NC_011132.1	RefSeq	gene	14709	16496	.	+	.	ID=gene-Sputnik_gp20;Dbxref=GeneID:6760338;Name=Sputnik_gp20;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp20
+NC_011132.1	RefSeq	CDS	14709	16496	.	+	0	ID=cds-YP_002122381.1;Parent=gene-Sputnik_gp20;Dbxref=GenBank:YP_002122381.1,GeneID:6760338;Name=YP_002122381.1;Note=capsid protein;gbkey=CDS;locus_tag=Sputnik_gp20;product=V20;protein_id=YP_002122381.1
+NC_011132.1	RefSeq	gene	16556	17884	.	+	.	ID=gene-Sputnik_gp21;Dbxref=GeneID:6760332;Name=Sputnik_gp21;gbkey=Gene;gene_biotype=protein_coding;locus_tag=Sputnik_gp21
+NC_011132.1	RefSeq	CDS	16556	17884	.	+	0	ID=cds-YP_002122382.1;Parent=gene-Sputnik_gp21;Dbxref=GenBank:YP_002122382.1,GeneID:6760332;Name=YP_002122382.1;gbkey=CDS;locus_tag=Sputnik_gp21;product=V21;protein_id=YP_002122382.1
+###

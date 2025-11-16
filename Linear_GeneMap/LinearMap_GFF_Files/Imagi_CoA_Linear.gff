@@ -1,0 +1,41 @@
+##gff-version 3
+##sequence-region Ga0505706_00106245 1 14046				
+Ga0505706_00106245	.	region	1	14046	.	.	.	ID= Ga0505706_00106245.1..14046;genome=genomic
+Ga0505706_00106245	.	gene	178	1911	.	-	.	ID=Ga0505706_00106245_178_1911;Name=Imagi_01;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	178	1911	.	-	0	ID=Ga0505706_00106245_178_1911;Parent=Ga0505706_00106245_178_1911;Name=Imagi_01;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	2069	2512	.	-	.	ID=Ga0505706_00106245_2069_2512;Name=Imagi_02;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	2069	2512	.	-	0	ID=Ga0505706_00106245_2069_2512;Parent=Ga0505706_00106245_2069_2512;Name=Imagi_02;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	2547	2786	.	-	.	ID=Ga0505706_00106245_2547_2786;Name=Imagi_03;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	2547	2786	.	-	0	ID=Ga0505706_00106245_2547_2786;;Parent=Ga0505706_00106245_2547_2786;Name=Imagi_03;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	2799	4556	.	-	.	ID=Ga0505706_00106245_2799_4556;Name=Imagi_04;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	2799	4556	.	-	0	ID=Ga0505706_00106245_2799_4556;Parent=Ga0505706_00106245_2799_4556;Name=Imagi_04;gbkey=CDS;product=MCP
+Ga0505706_00106245	.	gene	4561	5700	.	-	.	ID=Ga0505706_00106245_4561_5700;Name=Imagi_05;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	4561	5700	.	-	0	ID=Ga0505706_00106245_4561_5700;Parent=Ga0505706_00106245_4561_5700;Name=Imagi_05;gbkey=CDS;product=Penton
+Ga0505706_00106245	.	gene	5715	6197	.	+	.	ID=Ga0505706_00106245_5715_6197;Name=Imagi_06;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	5715	6197	.	+	0	ID=Ga0505706_00106245_5715_6197;Parent=Ga0505706_00106245_5715_6197;Name=Imagi_06;gbkey=CDS;product=PRO
+Ga0505706_00106245	.	gene	6346	6930	.	-	.	ID=Ga0505706_00106245_6346_6930;Name=Imagi_07;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	6346	6930	.	-	0	ID=Ga0505706_00106245_6346_6930;Parent=Ga0505706_00106245_6346_6930;Name=Imagi_07;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	6964	8178	.	-	.	ID=Ga0505706_00106245_6964_8178;Name=Imagi_08;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	6964	8178	.	-	0	ID=Ga0505706_00106245_6964_8178;Parent=Ga0505706_00106245_6964_8178;Name=Imagi_08;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	8214	9188	.	-	.	ID=Ga0505706_00106245_8214_9188;Name=Imagi_09;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	8214	9188	.	-	0	ID=Ga0505706_00106245_8214_9188;Parent=Ga0505706_00106245_8214_9188;Name=Imagi_09;gbkey=CDS;product=ATPase
+Ga0505706_00106245	.	gene	9233	9370	.	-	.	ID=Ga0505706_00106245_9233_9370;Name=Imagi_10;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	9233	9370	.	-	0	ID=Ga0505706_00106245_9233_9370;Parent=Ga0505706_00106245_9233_9370;Name=Imagi_10;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	9539	10270	.	-	.	ID=Ga0505706_00106245_9539_10270;Name=Imagi_11;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	9539	10270	.	-	0	ID=Ga0505706_00106245_9539_10270;Parent=Ga0505706_00106245_9539_10270;Name=Imagi_11;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	10309	10716	.	-	.	ID=Ga0505706_00106245_10309_10716;Name=Imagi_12;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	10309	10716	.	-	0	ID=Ga0505706_00106245_10309_10716;Parent=Ga0505706_00106245_10309_10716;Name=Imagi_12;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	10762	11193	.	+	.	ID=Ga0505706_00106245_10762_11193;Name=Imagi_13;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	10762	11193	.	+	0	ID=Ga0505706_00106245_10762_11193;Parent=Ga0505706_00106245_10762_11193;Name=Imagi_13;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	11284	11514	.	-	.	ID=Ga0505706_00106245_11284_11514;Name=Imagi_14;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	11284	11514	.	-	0	ID=Ga0505706_00106245_11284_11514;Parent=Ga0505706_00106245_11284_11514;Name=Imagi_14;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	11561	11797	.	+	.	ID=Ga0505706_00106245_11561_11797;Name=Imagi_15;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	11561	11797	.	+	0	ID=Ga0505706_00106245_11561_11797;Parent=Ga0505706_00106245_11561_11797;Name=Imagi_15;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	11751	12302	.	-	.	ID=Ga0505706_00106245_11751_12302;Name=Imagi_16;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	11751	12302	.	-	0	ID=Ga0505706_00106245_11751_12302;Parent=Ga0505706_00106245_11751_12302;Name=Imagi_16;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	12495	13019	.	+	.	ID=Ga0505706_00106245_12495_13019;Name=Imagi_17;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	12495	13019	.	+	0	ID=Ga0505706_00106245_12495_13019;Parent=Ga0505706_00106245_12495_13019;Name=Imagi_17;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	13061	13639	.	+	.	ID=Ga0505706_00106245_13061_13639;Name=Imagi_18;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	13061	13639	.	+	0	ID=Ga0505706_00106245_13061_13639;Parent=Ga0505706_00106245_13601_13639;Name=Imagi_18;gbkey=CDS;product=hypothetical protein
+Ga0505706_00106245	.	gene	13614	13916	.	-	.	ID=Ga0505706_00106245_13614_13916;Name=Imagi_19;gbkey=gene;gene_biotype=protein_coding
+Ga0505706_00106245	.	CDS	13614	13916		-	0	ID=Ga0505706_00106245_13614_13916;Parent=Ga0505706_00106245_13614_13916;Name=Imagi_19;gbkey=CDS;product=hypothetical protein

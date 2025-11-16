@@ -1,0 +1,49 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+#!genome-build ViralProj64497
+#!genome-build-accession NCBI_Assembly:GCF_000890715.1
+##sequence-region NC_015230.1 1 19063
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1932931
+NC_015230.1	RefSeq	region	1	19063	.	+	.	ID=NC_015230.1:1..19063;Dbxref=taxon:1932931;Is_circular=true;collection-date=1991;country=USA: Gulf of Mexico coastal waters%2C TX;gbkey=Src;genome=genomic;mol_type=genomic DNA;nat-host=Cafeteria roenbergensis strain E4-10;strain=Spezl
+NC_015230.1	RefSeq	gene	52	2010	.	+	.	ID=gene-Mvrk_gpp01;Dbxref=GeneID:10322576;Name=MV01;gbkey=Gene;gene=MV01;gene_biotype=protein_coding;locus_tag=Mvrk_gpp01
+NC_015230.1	RefSeq	CDS	52	2010	.	+	0	ID=cds-YP_004300279.1;Parent=gene-Mvrk_gpp01;Dbxref=GenBank:YP_004300279.1,GeneID:10322576;Name=YP_004300279.1;gbkey=CDS;gene=MV01;locus_tag=Mvrk_gpp01;product=putative superfamily 3 helicase;protein_id=YP_004300279.1
+NC_015230.1	RefSeq	gene	2062	3138	.	-	.	ID=gene-Mvrk_gpp02;Dbxref=GeneID:10322557;Name=MV02;gbkey=Gene;gene=MV02;gene_biotype=protein_coding;locus_tag=Mvrk_gpp02
+NC_015230.1	RefSeq	CDS	2062	3138	.	-	0	ID=cds-YP_004300280.1;Parent=gene-Mvrk_gpp02;Dbxref=GenBank:YP_004300280.1,GeneID:10322557;Name=YP_004300280.1;gbkey=CDS;gene=MV02;locus_tag=Mvrk_gpp02;product=putative rve super family integrase;protein_id=YP_004300280.1
+NC_015230.1	RefSeq	gene	3249	5102	.	+	.	ID=gene-Mvrk_gpp03;Dbxref=GeneID:10322558;Name=MV03;gbkey=Gene;gene=MV03;gene_biotype=protein_coding;locus_tag=Mvrk_gpp03
+NC_015230.1	RefSeq	CDS	3249	5102	.	+	0	ID=cds-YP_004300281.1;Parent=gene-Mvrk_gpp03;Dbxref=GenBank:YP_004300281.1,GeneID:10322558;Name=YP_004300281.1;gbkey=CDS;gene=MV03;locus_tag=Mvrk_gpp03;product=putative protein-primed B-family DNA polymerase;protein_id=YP_004300281.1
+NC_015230.1	RefSeq	gene	5154	5492	.	+	.	ID=gene-Mvrk_gpp04;Dbxref=GeneID:10322559;Name=MV04;gbkey=Gene;gene=MV04;gene_biotype=protein_coding;locus_tag=Mvrk_gpp04
+NC_015230.1	RefSeq	CDS	5154	5492	.	+	0	ID=cds-YP_004300282.1;Parent=gene-Mvrk_gpp04;Dbxref=GenBank:YP_004300282.1,GeneID:10322559;Name=YP_004300282.1;gbkey=CDS;gene=MV04;locus_tag=Mvrk_gpp04;product=hypothetical protein;protein_id=YP_004300282.1
+NC_015230.1	RefSeq	gene	5549	5833	.	+	.	ID=gene-Mvrk_gpp05;Dbxref=GeneID:10322560;Name=MV05;gbkey=Gene;gene=MV05;gene_biotype=protein_coding;locus_tag=Mvrk_gpp05
+NC_015230.1	RefSeq	CDS	5549	5833	.	+	0	ID=cds-YP_004300283.1;Parent=gene-Mvrk_gpp05;Dbxref=GenBank:YP_004300283.1,GeneID:10322560;Name=YP_004300283.1;gbkey=CDS;gene=MV05;locus_tag=Mvrk_gpp05;product=hypothetical protein;protein_id=YP_004300283.1
+NC_015230.1	RefSeq	gene	5894	6391	.	+	.	ID=gene-Mvrk_gpp06;Dbxref=GeneID:10322561;Name=MV06;gbkey=Gene;gene=MV06;gene_biotype=protein_coding;locus_tag=Mvrk_gpp06
+NC_015230.1	RefSeq	CDS	5894	6391	.	+	0	ID=cds-YP_004300284.1;Parent=gene-Mvrk_gpp06;Dbxref=GenBank:YP_004300284.1,GeneID:10322561;Name=YP_004300284.1;Note=contains GIY-YIG endonuclease motif;gbkey=CDS;gene=MV06;locus_tag=Mvrk_gpp06;product=hypothetical protein;protein_id=YP_004300284.1
+NC_015230.1	RefSeq	gene	6522	6740	.	+	.	ID=gene-Mvrk_gpp07;Dbxref=GeneID:10322562;Name=MV07;gbkey=Gene;gene=MV07;gene_biotype=protein_coding;locus_tag=Mvrk_gpp07
+NC_015230.1	RefSeq	CDS	6522	6740	.	+	0	ID=cds-YP_004300285.1;Parent=gene-Mvrk_gpp07;Dbxref=GenBank:YP_004300285.1,GeneID:10322562;Name=YP_004300285.1;gbkey=CDS;gene=MV07;locus_tag=Mvrk_gpp07;product=hypothetical protein;protein_id=YP_004300285.1
+NC_015230.1	RefSeq	gene	6812	7180	.	-	.	ID=gene-Mvrk_gpp08;Dbxref=GeneID:10322563;Name=MV08;gbkey=Gene;gene=MV08;gene_biotype=protein_coding;locus_tag=Mvrk_gpp08
+NC_015230.1	RefSeq	CDS	6812	7180	.	-	0	ID=cds-YP_004300286.1;Parent=gene-Mvrk_gpp08;Dbxref=GenBank:YP_004300286.1,GeneID:10322563;Name=YP_004300286.1;gbkey=CDS;gene=MV08;locus_tag=Mvrk_gpp08;product=hypothetical protein;protein_id=YP_004300286.1
+NC_015230.1	RefSeq	gene	7228	7800	.	-	.	ID=gene-Mvrk_gpp09;Dbxref=GeneID:10322564;Name=MV09;gbkey=Gene;gene=MV09;gene_biotype=protein_coding;locus_tag=Mvrk_gpp09
+NC_015230.1	RefSeq	CDS	7228	7800	.	-	0	ID=cds-YP_004300287.1;Parent=gene-Mvrk_gpp09;Dbxref=GenBank:YP_004300287.1,GeneID:10322564;Name=YP_004300287.1;gbkey=CDS;gene=MV09;locus_tag=Mvrk_gpp09;product=hypothetical protein;protein_id=YP_004300287.1
+NC_015230.1	RefSeq	gene	7846	8133	.	-	.	ID=gene-Mvrk_gpp10;Dbxref=GeneID:10322565;Name=MV10;gbkey=Gene;gene=MV10;gene_biotype=protein_coding;locus_tag=Mvrk_gpp10
+NC_015230.1	RefSeq	CDS	7846	8133	.	-	0	ID=cds-YP_004300288.1;Parent=gene-Mvrk_gpp10;Dbxref=GenBank:YP_004300288.1,GeneID:10322565;Name=YP_004300288.1;gbkey=CDS;gene=MV10;locus_tag=Mvrk_gpp10;product=hypothetical protein;protein_id=YP_004300288.1
+NC_015230.1	RefSeq	gene	8173	8337	.	-	.	ID=gene-Mvrk_gpp11;Dbxref=GeneID:10322566;Name=MV11;gbkey=Gene;gene=MV11;gene_biotype=protein_coding;locus_tag=Mvrk_gpp11
+NC_015230.1	RefSeq	CDS	8173	8337	.	-	0	ID=cds-YP_004300289.1;Parent=gene-Mvrk_gpp11;Dbxref=GenBank:YP_004300289.1,GeneID:10322566;Name=YP_004300289.1;gbkey=CDS;gene=MV11;locus_tag=Mvrk_gpp11;product=hypothetical protein;protein_id=YP_004300289.1
+NC_015230.1	RefSeq	gene	8365	9000	.	-	.	ID=gene-Mvrk_gpp12;Dbxref=GeneID:10322567;Name=MV12;gbkey=Gene;gene=MV12;gene_biotype=protein_coding;locus_tag=Mvrk_gpp12
+NC_015230.1	RefSeq	CDS	8365	9000	.	-	0	ID=cds-YP_004300290.1;Parent=gene-Mvrk_gpp12;Dbxref=GenBank:YP_004300290.1,GeneID:10322567;Name=YP_004300290.1;gbkey=CDS;gene=MV12;locus_tag=Mvrk_gpp12;product=hypothetical protein;protein_id=YP_004300290.1
+NC_015230.1	RefSeq	gene	9049	11187	.	-	.	ID=gene-Mvrk_gpp13;Dbxref=GeneID:10322568;Name=MV13;gbkey=Gene;gene=MV13;gene_biotype=protein_coding;locus_tag=Mvrk_gpp13
+NC_015230.1	RefSeq	CDS	9049	11187	.	-	0	ID=cds-YP_004300291.1;Parent=gene-Mvrk_gpp13;Dbxref=GenBank:YP_004300291.1,GeneID:10322568;Name=YP_004300291.1;Note=contains alpha/beta hydrolase domain;gbkey=CDS;gene=MV13;locus_tag=Mvrk_gpp13;product=hypothetical protein;protein_id=YP_004300291.1
+NC_015230.1	RefSeq	gene	11262	12077	.	+	.	ID=gene-Mvrk_gpp14;Dbxref=GeneID:10322569;Name=MV14;gbkey=Gene;gene=MV14;gene_biotype=protein_coding;locus_tag=Mvrk_gpp14
+NC_015230.1	RefSeq	CDS	11262	12077	.	+	0	ID=cds-YP_004300292.1;Parent=gene-Mvrk_gpp14;Dbxref=GenBank:YP_004300292.1,GeneID:10322569;Name=YP_004300292.1;gbkey=CDS;gene=MV14;locus_tag=Mvrk_gpp14;product=hypothetical protein;protein_id=YP_004300292.1
+NC_015230.1	RefSeq	gene	12273	13205	.	+	.	ID=gene-Mvrk_gpp15;Dbxref=GeneID:10322570;Name=MV15;gbkey=Gene;gene=MV15;gene_biotype=protein_coding;locus_tag=Mvrk_gpp15
+NC_015230.1	RefSeq	CDS	12273	13205	.	+	0	ID=cds-YP_004300293.1;Parent=gene-Mvrk_gpp15;Dbxref=GenBank:YP_004300293.1,GeneID:10322570;Name=YP_004300293.1;gbkey=CDS;gene=MV15;locus_tag=Mvrk_gpp15;product=putative FtsK-HerA family ATPase;protein_id=YP_004300293.1
+NC_015230.1	RefSeq	gene	13239	13808	.	+	.	ID=gene-Mvrk_gpp16;Dbxref=GeneID:10322571;Name=MV16;gbkey=Gene;gene=MV16;gene_biotype=protein_coding;locus_tag=Mvrk_gpp16
+NC_015230.1	RefSeq	CDS	13239	13808	.	+	0	ID=cds-YP_004300294.1;Parent=gene-Mvrk_gpp16;Dbxref=GenBank:YP_004300294.1,GeneID:10322571;Name=YP_004300294.1;gbkey=CDS;gene=MV16;locus_tag=Mvrk_gpp16;product=putative cysteine protease;protein_id=YP_004300294.1
+NC_015230.1	RefSeq	gene	13850	14761	.	+	.	ID=gene-Mvrk_gpp17;Dbxref=GeneID:10322572;Name=MV17;gbkey=Gene;gene=MV17;gene_biotype=protein_coding;locus_tag=Mvrk_gpp17
+NC_015230.1	RefSeq	CDS	13850	14761	.	+	0	ID=cds-YP_004300295.1;Parent=gene-Mvrk_gpp17;Dbxref=GenBank:YP_004300295.1,GeneID:10322572;Name=YP_004300295.1;gbkey=CDS;gene=MV17;locus_tag=Mvrk_gpp17;product=hypothetical protein;protein_id=YP_004300295.1
+NC_015230.1	RefSeq	gene	14876	16696	.	+	.	ID=gene-Mvrk_gpp18;Dbxref=GeneID:10322573;Name=MV18;gbkey=Gene;gene=MV18;gene_biotype=protein_coding;locus_tag=Mvrk_gpp18
+NC_015230.1	RefSeq	CDS	14876	16696	.	+	0	ID=cds-YP_004300296.1;Parent=gene-Mvrk_gpp18;Dbxref=GenBank:YP_004300296.1,GeneID:10322573;Name=YP_004300296.1;gbkey=CDS;gene=MV18;locus_tag=Mvrk_gpp18;product=putative major capsid protein;protein_id=YP_004300296.1
+NC_015230.1	RefSeq	gene	16755	18503	.	+	.	ID=gene-Mvrk_gpp19;Dbxref=GeneID:10322574;Name=MV19;gbkey=Gene;gene=MV19;gene_biotype=protein_coding;locus_tag=Mvrk_gpp19
+NC_015230.1	RefSeq	CDS	16755	18503	.	+	0	ID=cds-YP_004300297.1;Parent=gene-Mvrk_gpp19;Dbxref=GenBank:YP_004300297.1,GeneID:10322574;Name=YP_004300297.1;Note=carboxy terminus similar to cell wall surface anchor domain protein from Bdellovibrio bacteriovorus;gbkey=CDS;gene=MV19;locus_tag=Mvrk_gpp19;product=hypothetical protein;protein_id=YP_004300297.1
+NC_015230.1	RefSeq	gene	18547	19005	.	-	.	ID=gene-Mvrk_gpp20;Dbxref=GeneID:10322575;Name=MV20;gbkey=Gene;gene=MV20;gene_biotype=protein_coding;locus_tag=Mvrk_gpp20
+NC_015230.1	RefSeq	CDS	18547	19005	.	-	0	ID=cds-YP_004300298.1;Parent=gene-Mvrk_gpp20;Dbxref=GenBank:YP_004300298.1,GeneID:10322575;Name=YP_004300298.1;Note=contains FNIP/IP22 repeats;gbkey=CDS;gene=MV20;locus_tag=Mvrk_gpp20;product=hypothetical protein;protein_id=YP_004300298.1
+###
